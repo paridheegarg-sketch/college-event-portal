@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ABES College Fest - College festival events, registration and updates.">
+  <title>ABES College Fest | College Fest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">✦</span> ABES College Fest</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#register">Register</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> THE BIGGEST CAMPUS CELEBRATION</p>
+        <h1>Make memories.<br><span>Make some noise.</span></h1>
+        <p class="hero-copy">Three unforgettable days of music, creativity, competition and campus energy. Your stage is waiting.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">Explore events <span>↗</span></a>
+          <a class="btn btn-outline" href="#register">Register now</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>03</strong><span>Days of fest</span></div>
+          <div><strong>12+</strong><span>Exciting events</span></div>
+          <div><strong>1K+</strong><span>Memories to make</span></div>
+        </div>
+      </div>
+      <div class="hero-sticker" aria-hidden="true"><span>GOOD<br>VIBES<br>ONLY</span><b>✳</b></div>
+    </section>
+
+    <section class="announcement">
+      <div class="container announcement-inner"><span class="announcement-tag">ANNOUNCEMENT</span><p>Registrations are open! Book your spot before the event slots fill up.</p><a href="#register">Register →</a></div>
+    </section>
+
+    <section class="section container" id="events">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR SPOTLIGHT</p><h2>Explore the <span>events.</span></h2></div>
+        <p class="section-intro">From the dance floor to the coding arena, there is something for everyone.</p>
+      </div>
+      <div class="filter-row" aria-label="Filter events">
+        <button class="filter-btn active" data-filter="all">All events</button>
+        <button class="filter-btn" data-filter="cultural">Cultural</button>
+        <button class="filter-btn" data-filter="technical">Technical</button>
+        <button class="filter-btn" data-filter="creative">Creative</button>
+      </div>
+      <div class="event-grid" id="eventGrid">
+        <article class="event-card" data-category="cultural">
+          <div class="event-art art-dance"><span>01 / CULTURAL</span><strong>✺</strong><small>MOVE TO YOUR BEAT</small></div>
+          <div class="event-info"><div><h3>Dance Battle</h3><p>Solo & group performances</p></div><span class="event-date">DAY 1</span></div>
+          <button class="text-link register-event" data-event="Dance Battle">Register for event ↗</button>
+        </article>
+        <article class="event-card" data-category="cultural">
+          <div class="event-art art-music"><span>02 / CULTURAL</span><strong>♫</strong><small>LET THE MUSIC SPEAK</small></div>
+          <div class="event-info"><div><h3>Battle of Bands</h3><p>Live music competition</p></div><span class="event-date">DAY 1</span></div>
+          <button class="text-link register-event" data-event="Battle of Bands">Register for event ↗</button>
+        </article>
+        <article class="event-card" data-category="technical">
+          <div class="event-art art-code"><span>03 / TECHNICAL</span><strong>{ }</strong><small>THINK. BUILD. WIN.</small></div>
+          <div class="event-info"><div><h3>Code Sprint</h3><p>Fast-paced coding challenge</p></div><span class="event-date">DAY 2</span></div>
+          <button class="text-link register-event" data-event="Code Sprint">Register for event ↗</button>
+        </article>
+        <article class="event-card" data-category="creative">
+          <div class="event-art art-photo"><span>04 / CREATIVE</span><strong>◎</strong><small>CAPTURE THE MOMENT</small></div>
+          <div class="event-info"><div><h3>Photo Walk</h3><p>Photography challenge</p></div><span class="event-date">DAY 2</span></div>
+          <button class="text-link register-event" data-event="Photo Walk">Register for event ↗</button>
+        </article>
+        <article class="event-card" data-category="technical">
+          <div class="event-art art-quiz"><span>05 / TECHNICAL</span><strong>?</strong><small>PUT YOUR MIND TO TEST</small></div>
+          <div class="event-info"><div><h3>Brainiac Quiz</h3><p>General knowledge quiz</p></div><span class="event-date">DAY 3</span></div>
+          <button class="text-link register-event" data-event="Brainiac Quiz">Register for event ↗</button>
+        </article>
+        <article class="event-card" data-category="creative">
+          <div class="event-art art-art"><span>06 / CREATIVE</span><strong>✎</strong><small>CREATE WITHOUT LIMITS</small></div>
+          <div class="event-info"><div><h3>Art Attack</h3><p>Poster and sketch contest</p></div><span class="event-date">DAY 3</span></div>
+          <button class="text-link register-event" data-event="Art Attack">Register for event ↗</button>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No events in this category yet.</p>
+    </section>
+
+    <section class="fest-strip">
+      <div class="container strip-content"><p class="eyebrow">NOT JUST AN EVENT. IT'S A FEELING.</p><h2>Bring your people.<br><span>Bring your energy.</span></h2><a class="btn btn-light" href="#register">Save your spot ↗</a></div>
+    </section>
+
+    <section class="section container" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">THE HIGHLIGHTS</p><h2>Feel the <span>vibe.</span></h2></div><p class="section-intro">A little glimpse of the colour, creativity and chaos that make campus festivals special.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-tile gallery-one"><span>01 — THE STAGE</span><strong>Own the<br>spotlight.</strong></div>
+        <div class="gallery-tile gallery-two"><span>02 — THE CROWD</span><strong>All together,<br>all energy.</strong></div>
+        <div class="gallery-tile gallery-three"><span>03 — THE CREATE</span><strong>Ideas in<br>full colour.</strong></div>
+      </div>
+      <p class="gallery-note">Gallery artwork is illustrative. Replace these tiles with your college's actual event photographs before final submission.</p>
+    </section>
+
+    <section class="register-section" id="register">
+      <div class="container register-layout">
+        <div class="register-copy"><p class="eyebrow">YOUR MOMENT STARTS HERE</p><h2>Ready to be<br><span>part of it?</span></h2><p>Fill in your details and choose the event you want to participate in. We can't wait to see you there!</p><div class="register-note">✦ &nbsp;Quick registration · Free entry for students</div></div>
+        <form class="registration-form" id="registrationForm">
+          <h3>Event registration</h3>
+          <p class="form-subtitle">All fields are required.</p>
+          <label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" placeholder="Enter your name" required minlength="2">
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+          <label for="college">College / university</label><input id="college" name="college" type="text" placeholder="Your college name" required>
+          <label for="eventSelect">Choose an event</label>
+          <select id="eventSelect" name="event" required><option value="">Select an event</option><option>Dance Battle</option><option>Battle of Bands</option><option>Code Sprint</option><option>Photo Walk</option><option>Brainiac Quiz</option><option>Art Attack</option></select>
+          <button class="btn btn-primary submit-btn" type="submit">Submit registration ↗</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+          <p class="privacy-note">Demo project: registrations are saved in this browser only.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading"><div><p class="eyebrow">LET'S CONNECT</p><h2>Need to <span>know more?</span></h2></div><p class="section-intro">Have a question about an event, registration or participation? Reach out to the student fest team.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><span>✉</span><p>EMAIL US</p><a href="mailto:info@abes.ac.in">info@abes.ac.in</a></div>
+        <div class="contact-card"><span>☎</span><p>CALL US</p><a href="tel:01207135112">01207135112</a></div>
+        <div class="contact-card"><span>⌖</span><p>FIND US</p><strong>19th KM Stone, NH-09 Ghaziabad(UP) PIN-201009,India</strong></div>
+      </div>
+      <p class="gallery-note">Replace the sample contact details above with your college's official information.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">✦</span> ABES College Fest</a><p>Made for the moments that matter. © <span id="year"></span> ABES College Fest.</p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
